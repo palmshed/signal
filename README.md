@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/palmshed/signal/main/.github/assets/thumbnail.png" alt="signal" width="100%">
+</p>
+
 # Signal
 
 > A minimal link-in-bio and social post hub. One page, all your content, gathered in one place.
